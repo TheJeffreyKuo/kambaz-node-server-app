@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "1234",
+    "name": "React JS",
+    "number": "CS1234",
+    "credits": 4,
+    "description": "Full Stack software developer",
+    "modules": [
+      {"_id":"M101","name":"Introduction to React","description":"Overview of React and its ecosystem.","lessons":[{"_id":"L101","name":"LEARNING OBJECTIVES","description":"Overview of course goals."},{"_id":"L102","name":"Introduction to the course","description":"What to expect from this course."},{"_id":"L103","name":"Learn what is Web Development","description":"Introduction to web development concepts."}]},
+      {"_id":"M102","name":"React Components","description":"Building and composing React components.","lessons":[{"_id":"L201","name":"Functional Components","description":"Creating functional components in React."},{"_id":"L202","name":"Props and State","description":"Passing data with props and managing state."},{"_id":"L203","name":"Component Lifecycle","description":"Understanding component lifecycle methods."}]},
+      {"_id":"M103","name":"React State and Hooks","description":"Managing state with hooks in React.","lessons":[{"_id":"L301","name":"useState Hook","description":"Managing local state with useState."},{"_id":"L302","name":"useEffect Hook","description":"Handling side effects with useEffect."},{"_id":"L303","name":"Custom Hooks","description":"Building reusable custom hooks."}]}
+    ]
+  },
+  {
+    "_id": "2386",
+    "name": "Game Dev",
+    "number": "CS5678",
+    "credits": 4,
+    "description": "Game Programming",
+    "modules": [
+      {"_id":"M201","name":"Introduction to Game Development","description":"Overview of game development concepts and tools.","lessons":[{"_id":"L401","name":"Game Design Principles","description":"Core principles of game design."},{"_id":"L402","name":"Game Engines Overview","description":"Comparing popular game engines."},{"_id":"L403","name":"Setting Up Unity","description":"Installing and configuring Unity."}]},
+      {"_id":"M202","name":"2D Game Development","description":"Building 2D games using sprites and physics.","lessons":[{"_id":"L411","name":"Sprites and Animation","description":"Working with 2D sprites and animations."},{"_id":"L412","name":"2D Physics","description":"Applying physics to 2D game objects."},{"_id":"L413","name":"Collision Detection","description":"Detecting and handling collisions."}]},
+      {"_id":"M203","name":"3D Game Development","description":"Creating 3D environments and gameplay mechanics.","lessons":[{"_id":"L421","name":"3D Modeling Basics","description":"Introduction to 3D modeling for games."},{"_id":"L422","name":"Lighting and Shaders","description":"Lighting techniques and shader programming."},{"_id":"L423","name":"3D Physics and Rigging","description":"Physics simulation and character rigging."}]}
+    ]
+  },
+  {
+    "_id": "2310",
+    "name": "Comp Arch",
+    "number": "EECE2310",
+    "credits": 4,
+    "description": "Computer Architecture",
+    "modules": [
+      {"_id":"M301","name":"Introduction to Computer Architecture","description":"Fundamentals of how computers are designed and built.","lessons":[{"_id":"L501","name":"Binary and Logic Gates","description":"Binary number system and logic gates."},{"_id":"L502","name":"CPU Architecture Overview","description":"Overview of CPU design."},{"_id":"L503","name":"Instruction Set Architecture","description":"Understanding ISA design."}]},
+      {"_id":"M302","name":"Memory Hierarchy","description":"Cache, RAM, and storage systems.","lessons":[{"_id":"L511","name":"Cache Memory","description":"How cache memory works."},{"_id":"L512","name":"Virtual Memory","description":"Virtual memory and paging."},{"_id":"L513","name":"Storage Systems","description":"Overview of storage technologies."}]},
+      {"_id":"M303","name":"Pipelining and Parallelism","description":"Techniques for improving CPU throughput.","lessons":[{"_id":"L521","name":"Pipeline Stages","description":"Stages of the CPU pipeline."},{"_id":"L522","name":"Hazards and Stalls","description":"Handling pipeline hazards."},{"_id":"L523","name":"Parallel Processing","description":"Introduction to parallel computing."}]}
+    ]
+  },
+  {
+    "_id": "2311",
+    "name": "Comp Arch Lab",
+    "number": "EECE2311",
+    "credits": 1,
+    "description": "Lab for Computer Architecture",
+    "modules": [
+      {"_id":"M401","name":"Computer Architecture Lab Intro","description":"Introduction to lab tools and environment.","lessons":[{"_id":"L601","name":"Lab Setup and Tools","description":"Setting up the lab environment."},{"_id":"L602","name":"Basic Circuit Design","description":"Designing basic digital circuits."},{"_id":"L603","name":"FPGA Introduction","description":"Introduction to FPGA programming."}]},
+      {"_id":"M402","name":"Digital Logic Design","description":"Designing combinational and sequential circuits.","lessons":[{"_id":"L611","name":"Combinational Circuits","description":"Designing combinational logic circuits."},{"_id":"L612","name":"Sequential Circuits","description":"Designing sequential logic circuits."},{"_id":"L613","name":"State Machines","description":"Implementing finite state machines."}]},
+      {"_id":"M403","name":"Assembly Programming Lab","description":"Writing and debugging assembly language programs.","lessons":[{"_id":"L621","name":"Assembly Syntax","description":"Basic assembly language syntax."},{"_id":"L622","name":"Registers and Memory","description":"Working with registers and memory."},{"_id":"L623","name":"Debugging Assembly","description":"Techniques for debugging assembly code."}]}
+    ]
+  },
+  {
+    "_id": "3200",
+    "name": "Databases",
+    "number": "CS3200",
+    "credits": 4,
+    "description": "Introduction to Databases",
+    "modules": [
+      {"_id":"M501","name":"Introduction to Databases","description":"Overview of database systems and data modeling.","lessons":[{"_id":"L701","name":"What is a Database?","description":"Introduction to database concepts."},{"_id":"L702","name":"Relational Model","description":"The relational data model."},{"_id":"L703","name":"ER Diagrams","description":"Creating entity-relationship diagrams."}]},
+      {"_id":"M502","name":"SQL and Querying","description":"Writing SQL queries to interact with databases.","lessons":[{"_id":"L711","name":"SELECT Statements","description":"Writing basic SELECT queries."},{"_id":"L712","name":"Joins and Subqueries","description":"Combining tables with joins."},{"_id":"L713","name":"Aggregation Functions","description":"Using GROUP BY and aggregate functions."}]},
+      {"_id":"M503","name":"Database Design and Normalization","description":"Designing efficient and normalized database schemas.","lessons":[{"_id":"L721","name":"1NF, 2NF, 3NF","description":"Understanding normalization forms."},{"_id":"L722","name":"BCNF and Beyond","description":"Advanced normalization techniques."},{"_id":"L723","name":"Schema Design Practice","description":"Applying normalization in practice."}]}
+    ]
+  },
+  {
+    "_id": "1112",
+    "name": "Public Speaking",
+    "number": "COMM1112",
+    "credits": 3,
+    "description": "Introduction to Public Speaking",
+    "modules": [
+      {"_id":"M601","name":"Foundations of Public Speaking","description":"Core concepts and principles of effective public speaking.","lessons":[{"_id":"L801","name":"Overcoming Speech Anxiety","description":"Techniques to manage nervousness."},{"_id":"L802","name":"Audience Analysis","description":"Understanding your audience."},{"_id":"L803","name":"Speech Organization","description":"Structuring an effective speech."}]},
+      {"_id":"M602","name":"Delivery and Presentation","description":"Techniques for effective vocal and physical delivery.","lessons":[{"_id":"L811","name":"Vocal Variety","description":"Using pitch and pace effectively."},{"_id":"L812","name":"Body Language","description":"Nonverbal communication techniques."},{"_id":"L813","name":"Visual Aids","description":"Using slides and props effectively."}]},
+      {"_id":"M603","name":"Persuasive and Informative Speaking","description":"Crafting and delivering persuasive and informative speeches.","lessons":[{"_id":"L821","name":"Informative Speech","description":"Structuring an informative talk."},{"_id":"L822","name":"Persuasive Techniques","description":"Using rhetoric and evidence."},{"_id":"L823","name":"Debate and Discussion","description":"Engaging in structured debate."}]}
+    ]
+  },
+  {
+    "_id": "6789",
+    "name": "QT",
+    "number": "CS6789",
+    "credits": 4,
+    "description": "Advanced Qt Development",
+    "modules": [
+      {"_id":"M701","name":"Introduction to Qt","description":"Overview of the Qt framework and its applications.","lessons":[{"_id":"L901","name":"Qt Overview","description":"What is Qt and what it can do."},{"_id":"L902","name":"Qt Creator IDE","description":"Setting up and using Qt Creator."},{"_id":"L903","name":"Signals and Slots","description":"Qt's event-driven programming model."}]},
+      {"_id":"M702","name":"Qt Widgets and UI Design","description":"Building desktop UIs with Qt Widgets.","lessons":[{"_id":"L911","name":"Qt Widgets Overview","description":"Overview of available Qt widgets."},{"_id":"L912","name":"Layouts and Forms","description":"Arranging widgets with layout managers."},{"_id":"L913","name":"Custom Widgets","description":"Creating custom Qt widget components."}]},
+      {"_id":"M703","name":"Qt Network and Data","description":"Networking and data management in Qt applications.","lessons":[{"_id":"L921","name":"HTTP Requests in Qt","description":"Making HTTP calls from Qt apps."},{"_id":"L922","name":"Qt SQL Module","description":"Connecting Qt to SQL databases."},{"_id":"L923","name":"JSON Handling in Qt","description":"Parsing and generating JSON in Qt."}]}
+    ]
+  }
+]
