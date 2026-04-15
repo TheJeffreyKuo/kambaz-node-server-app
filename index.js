@@ -8,6 +8,7 @@ import CourseRoutes from "./(kambaz)/courses/routes.js";
 import ModulesRoutes from "./(kambaz)/modules/routes.js";
 import AssignmentRoutes from "./(kambaz)/assignments/routes.js";
 import EnrollmentRoutes from "./(kambaz)/enrollments/routes.js";
+import QuizzesRoutes from "./(kambaz)/quizzes/routes.js";
 import db from "./(kambaz)/database/index.js";
 import cors from "cors";
 import session from "express-session";
@@ -21,7 +22,7 @@ app.use(
   })
 );
 const sessionOptions = {
-  secret: process.env.SESSION_SECRET || "kambaz",
+  secret: process.env.SESSION_SECRET || "kambazfinal",
   resave: false,
   saveUninitialized: false,
 };
@@ -40,6 +41,7 @@ CourseRoutes(app, db);
 ModulesRoutes(app, db);
 AssignmentRoutes(app, db);
 EnrollmentRoutes(app, db);
+QuizzesRoutes(app, db);
 Lab5(app);
 Hello(app);
 app.listen(process.env.PORT || 4000);

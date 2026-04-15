@@ -51,11 +51,15 @@ export default function UserRoutes(app, db) {
   };
   const signin = async (req, res) => {
     const { username, password } = req.body;
+    console.log("Attempting to sign in with username, password:", username, password);
     const currentUser = await dao.findUserByCredentials(username, password);
+    console.log("Sign in result for username:", username, "is", currentUser);
     if (currentUser) {
       req.session["currentUser"] = currentUser;
       res.json(currentUser);
     } else {
+      console.log("Sign in failed for username:", username);
+
       res.status(401).json({ message: "Unable to login. Try again later." });
     }
   };
