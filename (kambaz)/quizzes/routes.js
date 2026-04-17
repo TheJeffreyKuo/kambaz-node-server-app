@@ -6,6 +6,11 @@ export default function QuizRoutes(app, db) {
     const quizzes = await dao.findQuizzesForCourse(courseId);
     res.json(quizzes);
   };
+  const findQuizById = async (req, res) => {
+    const { quizId } = req.params;
+    const quiz = await dao.findQuizById(quizId);
+    res.json(quiz);
+  };
   const createQuiz = async (req, res) => {
     const { courseId } = req.params;
     const quiz = {
@@ -28,18 +33,19 @@ export default function QuizRoutes(app, db) {
   };
   const publishQuiz = async (req, res) => {
     const { quizId } = req.params;
-    const status = await dao.updateQuiz(quizId, { published: "yes" });
+    const status = await dao.publishQuiz(quizId);
     res.json(status);
   };
   const unpublishQuiz = async (req, res) => {
     const { quizId } = req.params;
-    const status = await dao.updateQuiz(quizId, { published: "no" });
+    const status = await dao.unpublishQuiz(quizId);
     res.json(status);
   };
   app.post("/api/quizzes/:quizId/publish", publishQuiz);
   app.post("/api/quizzes/:quizId/unpublish", unpublishQuiz);
   app.get("/api/courses/:courseId/quizzes", findQuizzesForCourse);
   app.post("/api/courses/:courseId/quizzes", createQuiz);
+  app.get("/api/quizzes/:quizId", findQuizById);
   app.delete("/api/quizzes/:quizId", deleteQuiz);
   app.put("/api/quizzes/:quizId", updateQuiz);
 }
